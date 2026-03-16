@@ -1,0 +1,7 @@
+openai
+easyocr
+pdf2image
+pillow
+python-dotenv
+numpy
+tqdm
